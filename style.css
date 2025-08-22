@@ -1,0 +1,93 @@
+/* Background */
+section {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h3 {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* Timer Container */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* Timer Display */
+.clk {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+#hour, #min, #second, p {
+  padding: 0 8px;
+}
+
+/* Buttons */
+.button {
+  margin-top: 10px;
+}
+
+a {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 0 8px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background: #fff;
+  color: #2575fc;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+a:hover {
+  background: #2575fc;
+  color: #fff;
+}
+
+a:active {
+  transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  h3 {
+    font-size: 28px;
+  }
+
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .clk {
+    font-size: 35px;
+  }
+
+  a {
+    font-size: 16px;
+    padding: 8px 15px;
+  }
+}
